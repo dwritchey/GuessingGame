@@ -28,7 +28,11 @@ def play_round(lower=1, upper=100):
 
 
 def main():
-    play_round()
+    while True:
+        play_round()
+        again = input("Play again? (y/n): ").strip().lower()
+        if again != "y":
+            break
 
 
 if __name__ == "__main__":
